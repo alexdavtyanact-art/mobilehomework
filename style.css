@@ -77,12 +77,19 @@ h1 {
     color: #16205F;
 }
 
+section {
+    position: relative;
+}
+
 .text {
-    min-width: 730px;
+    position: relative;
+    z-index: 1;
+    max-width: 730px;
     border-top-right-radius: 100px;
-    margin: 106px 200px;
+    margin: 106px 200px 106px 0;
     padding-top: 50px;
     padding-inline-start: 10px;
+    background-color: #ffffff;
 }
 
 .text p {
@@ -107,6 +114,7 @@ h1 {
     border-radius: 8px;
     color: white;
     text-align: center;
+    cursor: pointer;
 }
 
 .secbtn img {
@@ -114,4 +122,20 @@ h1 {
     width: 14px;
     height: 14px;
     object-fit: contain;
+}
+
+.image {
+    display: flex;
+    justify-content: flex-end;
+    position: absolute;
+    top: -40px;
+    right: 0;
+    z-index: 0;
+    width: 65%;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
